@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Волшебный музей</title>
+  <meta name="description" content="Одностраничный виртуальный музей: Шапка-невидимка, Ковер-самолёт, Лампа джина, Волшебная палочка. Каждому экспонату — легенда и факты." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header" aria-label="Навигация по музею">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">✨</span>
+        <span class="brand-name">Волшебный музей</span>
+      </div>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="#hat">Шапка-невидимка</a>
+        <a class="nav-link" href="#carpet">Ковер-самолёт</a>
+        <a class="nav-link" href="#lamp">Лампа джина</a>
+        <a class="nav-link" href="#wand">Волшебная палочка</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-content" aria-label="Экспозиции музея">
+    <!-- Шапка-невидимка -->
+    <section id="hat" class="exhibit">
+      <div class="section-inner container">
+        <div class="exhibit-media" aria-label="Иконка шапки">
+          <!-- Шапка-невидимка (SVG) -->
+          <svg width="240" height="240" viewBox="0 0 64 64" role="img" aria-label="Шапка-невидимка">
+            <defs>
+              <linearGradient id="gHat" x1="0" y1="0" x2="1" y2="1">
+                <stop stop-color="#b89cff" offset="0"/>
+                <stop stop-color="#5b4cff" offset="1"/>
+              </linearGradient>
+            </defs>
+            <path d="M8 40 h48 v8 a2 2 0 0 1 -2 2 H10 a2 2 0 0 1 -2 -2z" fill="url(#gHat)" stroke="#fff" stroke-width="1.5"/>
+            <path d="M18 40 V22 a14 14 0 0 1 28 0 v18" fill="none" stroke="white" stroke-width="2"/>
+            <rect x="16" y="14" width="32" height="10" rx="4" fill="url(#gHat)" stroke="#fff" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="exhibit-content">
+          <h2>Шапка-невидимка</h2>
+          <p class="legend">Легенда: шляпа мастеров невидимости, носившаяся тайными путниками, чтобы исчезнуть из виду и пройти незаметно сквозь толпу.</p>
+          <ul class="facts">
+            <li>Факт: увиденная кем-то шляпа мгновенно минимизирует зримый контраст, делая владельца «скрытым».</li>
+            <li>Факт: подобная технология существует в легендах как символ секретных маршрутов и скрытой силы.</li>
+            <li>Факт: носить её можно только по приглашению судьбы. </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ковер-самолёт -->
+    <section id="carpet" class="exhibit">
+      <div class="section-inner container reverse">
+        <div class="exhibit-media" aria-label="Иконка ковра">
+          <svg width="240" height="240" viewBox="0 0 64 64" role="img" aria-label="Ковер-самолёт">
+            <defs>
+              <linearGradient id="gCarpet" x1="0" y1="0" x2="1" y2="1">
+                <stop stop-color="#ffb347" offset="0"/>
+                <stop stop-color="#ff6f61" offset="1"/>
+              </linearGradient>
+            </defs>
+            <path d="M6 40 q14 -20 28 -20 t28 20 v12 h-64z" fill="url(#gCarpet)" stroke="#fff" stroke-width="1.5"/>
+            <path d="M8 40 l14 -14 l12 4 l22 -6" fill="none" stroke="#fff" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="exhibit-content">
+          <h2>Ковер-самолёт</h2>
+          <p class="legend">Легенда: тканый из света и песчинок востоков, ковер поднимает в небо любого путника, облекая его свободой полёта.</p>
+          <ul class="facts">
+            <li>Факт: история ковра окружена мифами о путешествиях между мирами.</li>
+            <li>Факт: каждый узор рассказывает маршрут древнего маршрута по звёздам.</li>
+            <li>Факт: полёт на ковре — это ощущение ветра и тишины одновременно.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Лампа джина -->
+    <section id="lamp" class="exhibit">
+      <div class="section-inner container">
+        <div class="exhibit-media" aria-label="Иконка лампы">
+          <svg width="240" height="240" viewBox="0 0 64 64" role="img" aria-label="Лампа джина">
+            <path d="M28 12 h8 a8 8 0 0 1 8 8 v8 h-8 v-6 h-8 v6 h-8 v-8 a8 8 0 0 1 8 -8z" fill="#ffd166" stroke="#fff" stroke-width="1.5"/>
+            <path d="M20 22 h24" stroke="#fff" stroke-width="2"/>
+            <circle cx="32" cy="28" r="6" fill="#fff" opacity=".3"/>
+          </svg>
+        </div>
+        <div class="exhibit-content">
+          <h2>Лампа джина</h2>
+          <p class="legend">Легенда: древняя лампа, в которой живет дух, исполняющий желания в границах загадок и осторожности.</p>
+          <ul class="facts">
+            <li>Факт: джин может исполнять до трёх желаний, если просьба не нарушает тьму и свет.</li>
+            <li>Факт: каждая лампа хранит историю своего владельца в сиянии пыли времени.</li>
+            <li>Факт: важна мудрость, чтобы желания не стали ловушкой.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Волшебная палочка -->
+    <section id="wand" class="exhibit">
+      <div class="section-inner container reverse">
+        <div class="exhibit-media" aria-label="Иконка палочки">
+          <svg width="240" height="240" viewBox="0 0 64 64" role="img" aria-label="Волшебная палочка">
+            <path d="M12 52 l20-20" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+            <path d="M32 32 l4-6" stroke="#ffd166" stroke-width="3"/>
+            <path d="M40 26 l8-4" stroke="#fff" stroke-width="3"/>
+            <circle cx="50" cy="18" r="2" fill="#fff"/>
+          </svg>
+        </div>
+        <div class="exhibit-content">
+          <h2>Волшебная палочка</h2>
+          <p class="legend">Легенда: палочка выбирает своего владельца, подстраиваясь под его намерения и характер руки.</p>
+          <ul class="facts">
+            <li>Факт: палочка сильна только при чистых целях и смелых намерениях.</li>
+            <li>Факт: каждая отметина на дереве рассказывает историю прошлых владельцев.</li>
+            <li>Факт: удача в полёте экспоната часто зависит от гармонии между владельцем и палочкой.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container" aria-label="Подвал">
+    <p>© 2026 Волшебный музей. Все экспонаты — плод магии и фантазии.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
